@@ -3,4 +3,4 @@ Welcome to the myFirstRepo wiki!
 
 ### My First Headline
 
-Made change in local repo
+Made change in local repository
